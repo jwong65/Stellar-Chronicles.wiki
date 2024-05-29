@@ -11,4 +11,9 @@ First page written. Currently the application has a start page with two buttons.
 
 Current blocker and issue to work on : Selected Card is highlighted blue on click but does not work across browsers. Card functionality is currently disabled but needs to be developed where you can select card and then the enemy.
     
+
+### 5/29/24 
+Application has been updated to have a modal that will appear when the user presses the select a card button. This is to circumvent the issue with the onClick function of clicking the card elements. Modal will display the current hand and when selecting a card it will highlight the card in a blue outline.
+
+If the user presses the button again, the modal will open and it will also tell you the current selected card. Current task is to have the selected enemy and then work reapplying the functionality of the cards function.
 ***
