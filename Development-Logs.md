@@ -25,4 +25,13 @@ Added maximumHealth to the enemy so there the user can see how much health they 
 
 Currently trying to resolve handleCardUse and other card types that are not damage based. Considering making a separate file for the functionality of the cards.
 
+### 6/19/24
+Issue with handleCardUse was brought to a utility folder to handle both healing cards and handle self-damage cards. There might be a different type that allows for multiple different effects so it is left open to card.type declaration. Both utility functions set the selectedCard to null that way it will not show a selectedCard for one that has already been used. 
+
+There is an issue with the selection of one section. When the player is at maximumHealth and selects the healing card it uses it up. The intended response is that the card will be selected but cannot be used. This will need to be fixed, but the functionality works as if the player is at a deficit health that is less than the maximumHealth then the player will be brought back to maximumHealth and not past it. 
+
+handleSelfDamage is done and the health is properly being displayed in the interface both when selecting the card from the menu or when you are clicking on it. In all cases when self-damage or heal is selected in the menu the card disappears and is put in the usedCards state. They can still be seen in the drawer, which is still not formatted so it looks odd. Currently the changes have not affected the other cards selection and doing damage to enemies. All cards continue to use the mana (even in the case of the unintended healing card, it is shown to be used in both card and mana).
+
+Further fixes will include fixing the health intended response when player is at maximum health and leaving it a selected card. It should not be able to be used when selecting an enemy afterwards. A map will need to be created for the new game function and currently looking into how to save the progress of a player for the map.
+
 ***
