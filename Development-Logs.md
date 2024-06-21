@@ -34,4 +34,9 @@ handleSelfDamage is done and the health is properly being displayed in the inter
 
 Further fixes will include fixing the health intended response when player is at maximum health and leaving it a selected card. It should not be able to be used when selecting an enemy afterwards. A map will need to be created for the new game function and currently looking into how to save the progress of a player for the map.
 
+### 6/21/24
+Adjusted the path for the start game button. Applied a catch all route for the starting menu. When pressing the start game button on the starting menu it brings the user to the create route, which is the NewGame component. Grid has a gap of 3px to show that it's not uniform. startGame directory where this information and map will be stored as well as the styling.
+
+Currently the NewGame component includes the Map component which for now is a grid of squares. I was debating on how to develop a linear path with multiple different choices. This is supposed to be a map where the user will be highlighted on the grid. Also considering whether to use click or keyboard actions, there needs to be a denial to allow skipping tiles. Unsure about how to bring up GameInterface with different information (enemy, deck, cards, health). Currently working on the functionality of the map before implementing the connectivity and information. 
+
 ***
